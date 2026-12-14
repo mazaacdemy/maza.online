@@ -22,3 +22,6 @@ yarn-error.log*
 
 # Temporary scripts
 scripts/
+
+# Secrets — never commit (R-60)
+gemini-keys.json
