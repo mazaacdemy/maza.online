@@ -1,0 +1,96 @@
+{
+  "_warning": "LOCAL MACHINE ONLY — contains live Gemini API keys. Do NOT commit, push or publish this file.",
+  "provider": "google-gemini",
+  "model": "gemini-2.5-flash",
+  "updatedAt": "2026-12-14T18:58:28.453Z",
+  "keys": [
+    {
+      "label": "Search by Photo · GEMINI_API_KEYS",
+      "key": "AIzaSyD2u0sgGgeUmzKX1DwOs6kMcmdFY4qPQsk"
+    },
+    {
+      "label": "ACMDB Ai chat hub · .env",
+      "key": "AIzaSyAbRHY_fXEj8_kTp6L6hZfBH9ojqAPboYc"
+    },
+    {
+      "label": "AlphaTeam · apiKey",
+      "key": "AIzaSyCHFAJ3aUW270kgLnIXPUEz6KWkdbtltfk"
+    },
+    {
+      "label": "AlphaTeam · config.ts",
+      "key": "AIzaSyBtZK8UbLkpYfMLrNIHMrlPfRQo3PJyr2o"
+    },
+    {
+      "label": "AlphaTeam · apiKey #2",
+      "key": "AIzaSyAAxRnl8bkEfuYqot4jRVcemLF9alQ6zHQ"
+    },
+    {
+      "label": "API Keys - AI Agents.txt · API Keys - AI Agents.txt",
+      "key": "AIzaSyCveunM6bDarB5176_yLc2KuN9DRUacNLk"
+    },
+    {
+      "label": "AutoMontaj · gemini_keys.txt",
+      "key": "AIzaSyD8lgrbv6aIP1q6XLg7cZIH5t7AuIf598I"
+    },
+    {
+      "label": "Books Bank · 001.txt",
+      "key": "AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY"
+    },
+    {
+      "label": "Books Bank · 001.txt #2",
+      "key": "AIzaSyD6n9asBjvx1yBHfhFhfw_kpS9Faq0BZHM"
+    },
+    {
+      "label": "Books Bank · 001.txt #3",
+      "key": "AIzaSyAPW83vB9zFQqfpMup_cMJdELqDQkWvTho"
+    },
+    {
+      "label": "Books Bank · 001.txt #4",
+      "key": "AIzaSyDnpgB-e3FlXdznSmv5U7S55StuyNlDu5Y"
+    },
+    {
+      "label": "Books Bank · 001.txt #5",
+      "key": "AIzaSyBWW50ghQ5qHpMg1gxHV7U9t0wHE0qIUk4"
+    },
+    {
+      "label": "Books Bank · 001.txt #6",
+      "key": "AIzaSyDmUQ6sj3nbs_ZiSsxsbP7L6qlPDT3cr4Q"
+    },
+    {
+      "label": "Books Bank · 001.txt #7",
+      "key": "AIzaSyAHCfkEDYwQD6HuUx2DyX3VylTrKZG7doM"
+    },
+    {
+      "label": "Claro · NEXT_PUBLIC_FIREBASE_API_KEY",
+      "key": "AIzaSyC09uwMHhg-es3NEZlaXlqy5hOdhouI1zA"
+    },
+    {
+      "label": "Employezy · io.audit.test.ts",
+      "key": "AIzaSyD-very-real-looking-google-api-ke"
+    },
+    {
+      "label": "Employezy · Save Gemini Key (already provided)",
+      "key": "AIzaSyAPvuEDlBF_EXpmtZuTF3kf2_cWp2Nfms4"
+    },
+    {
+      "label": "Geel Community Hub · apiKey",
+      "key": "AIzaSyCV79jv-PIPbg0QiazcJfc8QkdzmGHekbw"
+    },
+    {
+      "label": "Maza Academy Local · For Gemini AI",
+      "key": "AIzaSyDYb985MvkEQc1-ESoycpRlBZs9YYqtUvU"
+    },
+    {
+      "label": "OpenCode-Contrib · record-replay.test.ts",
+      "key": "AIzaSyDHibiBRvJZLsFnPYPoiTwxY4ztQ55yqCE"
+    },
+    {
+      "label": "Sakanak · google-services.json",
+      "key": "AIzaSyD4sQrVOkhJo63ntVppdLbt9NKC7D81mzY"
+    },
+    {
+      "label": "Social manager · YOUTUBE_API_KEY",
+      "key": "AIzaSyBO-oGSzXVTgOc2YbE8YB8p-URIC-M_TjM"
+    }
+  ]
+}
